@@ -8,3 +8,9 @@ Early thoughts
   - IIIF endpoint interacts ONLY with triple store
   - Triple store could interact with archive to preserve data? With current setup, this is not necessary
     since the triple store can be backed up. This means the archive is read only.
+
+## Tech possibilities
+
+### Triple Stores
+* Jena (https://jena.apache.org/) : open source
+* MarketLogic (http://www.marklogic.com/) : 'free' developer license
